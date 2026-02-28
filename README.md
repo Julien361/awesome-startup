@@ -96,6 +96,7 @@ The role of Marketing has dramatically evolved over the last decade. Historicall
 - [AngelList](https://angel.co/)
 - [BetaPage](https://betapage.co/)
 - [StartupJohn](https://www.startupjohn.com/)
+- [HowMuchToStartABusiness](https://howmuchtostartabusiness.com/) - A comprehensive startup cost calculator that helps entrepreneurs estimate initial funding needs based on industry, location, and business size
 
 # Accelerators
 - [Alchemist](https://alchemistaccelerator.com/) - Enterprise sales accelerator
